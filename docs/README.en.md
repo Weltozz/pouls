@@ -45,3 +45,7 @@ To uninstall, disable login launch, quit Pouls and move the installed app to the
 The app reads local system counters, stores settings on the Mac and sends no telemetry. Sampling pauses while the display sleeps or the session is locked. Review diagnostics for personal information before sharing them.
 
 Run `make test` on macOS. The rendering tests draw offscreen and write previews to `build/instantanes/`. Run `swift test --filter PreviewTests` to generate the image above.
+
+## License
+
+[MIT License](../LICENSE) © 2026 Weltozz.

@@ -64,3 +64,7 @@ scripts/verifier.sh build/Pouls.app
 Les tests de rendu produisent leurs images hors écran dans `build/instantanes/`. Pour régénérer uniquement l’aperçu du README, exécute `swift test --filter PreviewTests`. Les fichiers de compilation et de mesure restent hors du dépôt.
 
 Consulte le [guide de contribution](CONTRIBUTING.md) pour les tests de mémoire et les relevés locaux.
+
+## Licence
+
+[Licence MIT](LICENSE) © 2026 Weltozz.
