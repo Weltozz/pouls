@@ -1,0 +1,29 @@
+# SwiftPM, Xcode and local builds
+/.build/
+/.swiftpm/
+/build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.app/
+*.dSYM/
+*.xcarchive/
+*.dmg
+*.zip
+.DS_Store
+._*
+
+# Local measurements, development notes and credentials
+*.log
+*.trace/
+*.memgraph
+*.xcresult/
+.env
+.env.*
+*.pem
+*.p12
+*.key
+*.mobileprovision
+*.provisionprofile
+*.xcconfig
+BRIEF.md
